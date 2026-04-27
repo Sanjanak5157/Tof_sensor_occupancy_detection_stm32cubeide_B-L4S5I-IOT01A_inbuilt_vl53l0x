@@ -1,0 +1,9 @@
+../Drivers/VL53L0X/Src/vl53l0x_platform.c:12:15:VL53L0X_WriteMulti	40	static
+../Drivers/VL53L0X/Src/vl53l0x_platform.c:19:15:VL53L0X_ReadMulti	40	static
+../Drivers/VL53L0X/Src/vl53l0x_platform.c:26:15:VL53L0X_WrByte	16	static
+../Drivers/VL53L0X/Src/vl53l0x_platform.c:30:15:VL53L0X_WrWord	24	static
+../Drivers/VL53L0X/Src/vl53l0x_platform.c:37:15:VL53L0X_WrDWord	32	static
+../Drivers/VL53L0X/Src/vl53l0x_platform.c:46:15:VL53L0X_RdByte	24	static
+../Drivers/VL53L0X/Src/vl53l0x_platform.c:50:15:VL53L0X_RdWord	32	static
+../Drivers/VL53L0X/Src/vl53l0x_platform.c:59:15:VL53L0X_RdDWord	32	static
+../Drivers/VL53L0X/Src/vl53l0x_platform.c:68:15:VL53L0X_PollingDelay	16	static
